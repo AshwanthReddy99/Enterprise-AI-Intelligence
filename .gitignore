@@ -1,0 +1,51 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# React frontend
+node_modules/
+dist/
+build/
+
+# Vector database and backups
+qdrant_storage/
+qdrant_backup/
+
+# AI model cache
+model_cache/
+.cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded documents
+uploads/
+uploaded_files/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Duplicate root frontend source
+/src/

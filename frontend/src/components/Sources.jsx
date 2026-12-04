@@ -1,0 +1,1 @@
+export default function Sources({sources=[]}){return sources.length>0&&<section className="panel"><h3>Supporting sources</h3>{sources.map((s,i)=><details key={i}><summary>[{s.source_number??i+1}] {s.title} · {s.department}</summary><p className="preserve">{s.content}</p></details>)}</section>;}
